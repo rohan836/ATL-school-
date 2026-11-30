@@ -1,36 +1,35 @@
 # Class 6 Electronics & Robotics Curriculum
 
-| Term | Month | Week | Module | Component / Topic | Project 1 | Project 2 | Project 3 | Project 4 | Project 5 |
-|---|---|---|---|---|---|---|---|---|---|
-| Term 1 | June | Week 01 | Module 1: Safety, Power & Measurement | Safety Gear, Power Extension Board & 12V 2A Adapter | Safe Multi-Bench Strip | Regulated Rail Check | Polarity Test Rig | Emergency Off Switch | Tool Safety Audit |
-| Term 1 | June | Week 01 | Module 1: Safety, Power & Measurement | Current, AC vs DC & Continuity Tester with Green LED | Broken-Wire Tracer | Door-Loop Alarm | Liquid Conductivity Tester | Fuse Integrity Check | Metal Seam Verifier |
-| Term 1 | June | Week 02 | Module 1: Safety, Power & Measurement | Digital Multimeter DMM | Resistor Band Verifier | Battery Load Drop Test | Diode One-Way Meter | Current Draw Audit | Continuity Fault Hunt |
-| Term 1 | June | Week 02 | Module 2: Core Components & Breadboarding | Resistor, Breadboard & 5mm LEDs | Matched Multi-Color LEDs | Dual-Bus Signal Matrix | Voltage Divider Ladder | Current-Limit Calculator | Tidy Test Strip |
-| Term 1 | June | Week 03 | Module 2: Core Components & Breadboarding | Tactile Push, Slide & DIP Switch Array | Binary 4-Bit LED Board | Two-Key Safe Vault | Mode Selector Panel | Hardware Address Switch | Truth-Table Trainer |
-| Term 1 | June | Week 03 | Module 2: Core Components & Breadboarding | Self-Adhesive Mini Proto Shield & Series-Parallel | Arduino Quick-Test Cap | Parallel Emergency Strip | Series String Compare | Compact Traffic Pod | Snap-On Button Deck |
-| Term 1 | July | Week 04 | Module 3: Analog Tuning, Storage & Switching | Potentiometer & Breadboard Trimpot 3362P | Precision Threshold Dial | Dual-LED Crossfader | Tone Pitch Controller | Comparator Reference Pod | Sensor Calibration Dial |
-| Term 1 | July | Week 04 | Module 3: Analog Tuning, Storage & Switching | Bare LDR Photoresistor & Bare NTC Thermistor 10kΩ | Streetlight Darkness Trigger | Fire Heat Sensor LED | Tea-Cup Overheat Alert | Sun-Shade Window Trigger | Dual Light-Heat Guard |
-| Term 1 | July | Week 05 | Module 3: Analog Tuning, Storage & Switching | Capacitor, Diode & Transistors BC547 / BC557 | 10-Second RC Timer | Flyback Motor Guard | Finger Touch Latch | Dual-Transistor Dark Lamp | Water Tank Level Probe |
-| Term 1 | July | Week 06 | Module 4: Voltage Regulation & Displays | Linear Voltage Regulators LM7805, LM7809 & LM7812 | Steady 5V Bench Rail | 12V-to-9V Radio Supply | Triple-Rail Power Box | Clean Sensor Bus | Over-Voltage Motor Guard |
-| Term 1 | July | Week 07 | Module 4: Voltage Regulation & Displays | 10-Segment LED Bargraph Display Array | Battery Charge Meter | Potentiometer Bar Gauge | Sound Level VU Bar | Water Tank Depth Meter | Darkness Intensity Bar |
-| Term 1 | August | Week 08 | Module 4: Voltage Regulation & Displays | Single 1-Digit 7-Segment Common Cathode & Anode | Manual BCD Number Box | Quiz Score Counter | Elevator Floor Sign | Stopwatch Digit Pod | Active High-Low Compare |
-| Term 1 | August | Week 09 | Module 5: LM555 Timer IC | Timer IC LM555 / NE555 Astable Mode | Variable Speed LED Blinker | Police Alternating Beacon | Adjustable Tone Piano | Tick-Tock Metronome | Laser Beam Modulator |
-| Term 1 | August | Week 10 | Module 5: LM555 Timer IC | Timer IC LM555 / NE555 Monostable Mode | 10-Second Handwash Timer | Hallway Delay Pushlight | Anti-Bounce Button Gate | Touch Latch Buzzer | Egg Boil Countdown |
-| Term 1 | September | Week 11 | Module 6: Relays & Arduino Nano | 2-Channel 5V Optocoupler Relay Module | Dual Lamp Sequencer | Alternating Pump Switch | Safe 12V Load Bridge | High-Low Trigger Test | Remote Door Chime Relay |
-| Term 1 | September | Week 12 | Module 6: Relays & Arduino Nano | Arduino Nano & USB Mini-B Cable | Compact Breadboard Blinker | Portable Ultrasonic Ruler | Pocket Reaction Duel | Mini Servo Sweeper | Nano Serial Monitor Lab |
-| Term 1 | October | Week 13 | Module 7: Environmental & Touch Sensors | DHT11 Digital Temperature & Humidity Sensor | Classroom Comfort Station | Heatwave Warning LED | Greenhouse Humidity Check | Breath Moisture Tester | Smart Fan Trigger |
-| Term 1 | October | Week 14 | Module 7: Environmental & Touch Sensors | Soil Moisture Sensor FC-28 & Raindrop Board | Potted Plant Thirst Alarm | Rooftop Rain Alert | Automatic Clothesline Retract | Flood Drain Detector | Dry-Soil Relay Trigger |
-| Term 2 | November | Week 15 | Module 8: Audio & Capacitive Touch | Sound Detection & Big Sound Microphone Modules | Clap-On Desk Lamp | Noise-Level Class Meter | Whistle-Triggered Buzzer | Knock Pattern Counter | Acoustic Relay Switch |
-| Term 2 | November | Week 16 | Module 8: Audio & Capacitive Touch | Capacitive Touch TTP223B, TTP22X & Metal Touch KY-036 | Secret Bookcase Latch | Tap-Toggle Bedside Light | Skin-Contact Door Bell | Touch-Safe Quiz Button | Hidden Drawer Lock |
-| Term 2 | December | Week 17 | Module 9: Optical & Motion Sensing | Laser Diode Emitter Module | Hallway Laser Tripwire | Mirror Bounce Maze | Long-Range Door Counter | Laser Morse Sender | Museum Case Protector |
-| Term 2 | December | Week 18 | Module 9: Optical & Motion Sensing | IR Optical Pair TSOP1738 + 940nm LED | TV Remote Decoder LED | Optical Wheel Tachometer | Non-Contact Lap Counter | IR Room Switch | Infrared Data Blipper |
-| Term 2 | December | Week 19 | Module 9: Optical & Motion Sensing | PIR Human Motion Detector HC-SR501 | Auto Classroom Entry Light | Intruder Motion Beeper | Wildlife Snap Trigger | Washroom Auto Fan | Corridor Welcome Voice |
-| Term 2 | January | Week 20 | Module 10: Control & Metal-Gear Actuators | Dual-Axis Analog Joystick Module | 2-Axis Pan-Tilt Laser | Maze Tilt Table | RGB Color Stick | LED Matrix Cursor | Robotic Crane Controller |
-| Term 2 | January | Week 21 | Module 10: Control & Metal-Gear Actuators | MG90S Metal-Gear Micro Servo | Heavy Barrier Toll Arm | Joystick Pan-Tilt Turret | Robotic Gripper Jaw | Laser Target Tracker | Auto Window Latch |
-| Term 2 | January | Week 22 | Module 11: Motor Drivers & Mobile Robotics | L293D Dual H-Bridge Motor Driver Module | Joystick Speed Car | No-Code IR Obstacle Buggy | Bidirectional Belt Lift | Differential Turn Rover | Dual-Fan Air Boat |
-| Term 2 | January | Week 23 | Module 11: Motor Drivers & Mobile Robotics | BLE Bluetooth Module HM-10 / AT-09 | iOS/Android Rover Control | BLE Smart Relay Switch | Wireless Touch Lamp | Phone Servo Dial | Remote Buzzer Locator |
-| Term 2 | February | Week 24 | Module 12: Fluid Pumping & Lab Organization | Submersible 12V Mini Water Pump | Auto Plant Irrigation Rig | Push-Button Drink Dispenser | Rain-Drain Sump Pump | Desktop Mini Fountain | Soil-Relay Closed Loop |
-| Term 2 | February | Week 25 | Module 12: Fluid Pumping & Lab Organization | Plastic Drawer Cabinet, Wall Pegboard & Storage Org | 60-Bin Resistor Library | Color-Coded LED Vault | Sensor Pinout Drawer Map | Bench Tool Shadow Board | Weekly Kit Audit System |
-| Term 2 | February | Week 26 | Module 13: Hand Measurement & Precision | Stainless Steel Rule, Measuring Tape & Sandpaper | Chassis Cutout Layout | Smooth Enclosure Edges | Sensor Window Sizing | Battery Bay Alignment | Wood/Acrylic Sand Finish |
-| Term 2 | March | Week 27 | Module 14: Thematic STEM Applications | Agritech STEM Application Kit | Smart Crop Watering Rig | Sunlight Tracked Bed | Rainwater Harvest Alert | Humidity Controlled Dome | Seed-Tray Heat Alarm |
-| Term 2 | March | Week 28 | Module 14: Thematic STEM Applications | Water & Sanitation STEM Kit | Overhead Tank Cutoff | Clean-Water Flow Alert | Greywater Level Gauge | Touchless Wash Timer | Overflow Valve Demo |
+**Focus:** Electronic Components & Automation
+
+**Learning objective:** Understand electronic switching, sensors, actuators and automatic control systems.
+
+**Primary boards:** Arduino Uno / Nano.
+
+**Annual plan:** 28 core lectures (Term 1: 1–14, Term 2: 15–28) + 4 flexible reserve lectures; 70–90 minutes weekly. Lectures 1–7 cover electronics foundations (25% of core lectures); 8–28 cover modern electronics, programming, automation, robotics and IoT (75%).
+
+[Master curriculum](../FRAMEWORK-AND-GUIDES/ELECTRONICS-ROBOTICS-CURRICULUM-CLASSES-5-TO-9.md)
+
+## Term 1 — Electronic Components & Control Systems
+
+| Lecture | Module | Concept | What to teach | Components & boards | Practical project |
+| --- | --- | --- | --- | --- | --- |
+| 1–2 | Electronic Components | Energy storage and current direction | Capacitor charging/discharging, diode polarity and protection | 100µF, 470µF capacitors, 1N4007, 1N4148 diodes | LED fading and polarity protection |
+| 3–4 | Transistors | Electronic switching | NPN, PNP, base, collector, emitter and switching | BC547, BC557, resistors, LEDs | Automatic night lamp |
+| 5–7 | Analog Electronics | Adjustable control and load switching | Voltage divider, potentiometer, relay and flyback protection | 10kΩ potentiometer, 5V relay, 2N2222, 1N4007 | Automatic fan prototype |
+| 8–9 | Embedded Programming | Programmable control | Functions, analog input, PWM and sensor thresholds | Arduino Nano, potentiometer, LEDs | Programmable control panel |
+| 10–12 | Sensors | Environmental measurement | Temperature, humidity, soil moisture, rain and motion | DHT11, soil moisture sensor, rain sensor, PIR, IR | Smart weather station |
+| 13–14 | Displays & Alerts | Information output | Displaying sensor values and generating warnings | 16×2 I2C LCD, OLED, buzzer | Science laboratory monitor |
+
+## Term 2 — Security, Robotics & Smart Agriculture
+
+| Lecture | Module | Concept | What to teach | Components & boards | Practical project |
+| --- | --- | --- | --- | --- | --- |
+| 15–17 | Digital Security | Password authentication | Keypad input, password comparison, access decisions | Arduino Nano, 4×4 keypad, servo, LCD | Password-protected locker |
+| 18–20 | Motor Control | Speed and direction | H-bridge, PWM, joystick control | TB6612FNG, BO motors, joystick | Joystick-controlled robot |
+| 21–24 | Smart Agriculture | Automatic watering | Soil measurement, thresholds, pump control and calibration | Soil moisture sensor, low-voltage pump, relay/driver, flyback protection | Automatic irrigation system |
+| 25–28 | School Innovation | Automatic control systems | Designing, building, debugging and improving | Previously learned components | Student-designed school automation project |
+
+**Reserve:** Use four additional sessions for prerequisite diagnostics, missed sessions, revision or unfinished projects. Reuse earlier components in new applications rather than repeating full lessons.
+
+**Implementation:** Projects are planned educational prototypes, not completed or approved installations. Check actual stock, pinouts, power budgets and voltage compatibility before each session. Use protected low-voltage supplies, current-limiting resistors, suitable motor/servo power and common ground where required. No student mains wiring, exposed mains testing or lithium-cell assembly. Soldering and workshop tools require adult supervision. Real school connections require qualified adult installation, safety and reliability approval. Camera/recognition is optional, consent-based and restricted to demo models; do not collect student biometric records or use it for actual access control.

@@ -1,34 +1,35 @@
 # Class 9 Electronics & Robotics Curriculum
 
-| Term | Month | Week | Module | Component / Topic | Project 1 | Project 2 | Project 3 | Project 4 | Project 5 |
-|---|---|---|---|---|---|---|---|---|---|
-| Term 1 | June | Week 01 | Module 1: Safety, Power & Core Verification | Safety Gear, DMM, 4S 4A Li-ion Charger & Battery Safety | 4S 14.8V Field Pack | Cell-Balance Health Check | High-Current Safety Fuse | Power-Rail Stress Test | Lab Fire & LiPo Drill |
-| Term 1 | June | Week 01 | Module 1: Safety, Power & Core Verification | AC vs DC, Resistor, Breadboard & LEDs, Switches, Potentiometer & LDR, Capacitor, Diode, Transistor, MOSFET & Regulators | High-Speed MOSFET Switch | Precision RC Low-Pass | Dual-Rail Buck Supply | Zener Reference Clamp | Differential Sensor Stage |
-| Term 1 | June | Week 02 | Module 2: Oscilloscope & Bare Microcontrollers | 50 MHz Digital Storage Oscilloscope DSO | PWM Duty-Cycle Inspector | Switch Bounce Capture | 555 Frequency & Rise Time | I2C/UART Signal Decoder | Motor Noise & Decoupling |
-| Term 1 | June | Week 03 | Module 2: Oscilloscope & Bare Microcontrollers | ATmega328P-PU Standalone IC with 16MHz Crystal | DIY Arduino on Breadboard | Ultra-Low-Power Sleep Node | Bare-Chip Bootloader Burn | Custom Clock Frequency Lab | Minimal Zero-PCB Timer |
-| Term 1 | June | Week 03 | Module 2: Oscilloscope & Bare Microcontrollers | ATmega16U2 Standalone IC | Custom USB-to-UART Bridge | USB HID Macro Keypad | USB Game Controller | Firmware Flasher Dongle | Serial Bus Sniffer |
-| Term 1 | July | Week 04 | Module 3: ESP32 Dual-Core & Edge IoT | ESP32 DevKit V1 Wi-Fi & BLE | Dual-Core Async Web Hub | BLE Telemetry App | Capacitive Touch Dimmer | OTA Firmware Station | Local MQTT Relay Node |
-| Term 1 | July | Week 05 | Module 3: ESP32 Dual-Core & Edge IoT | Seeed Studio XIAO ESP32-S3 | Thumb-Sized Lipo Wearable | Gesture Watch Prototype | BLE Step Counter | Mini Wi-Fi Panic Badge | Compact Smart Sensor Tag |
-| Term 1 | July | Week 06 | Module 3: ESP32 Dual-Core & Edge IoT | Espressif ESP32-S3-DevKitC-1-N8R8 | High-Speed Telemetry Logger | PSRAM Ring-Buffer Scope | Dual-USB Command Bridge | Smart Lab Environmental Hub | Multi-Sensor Dashboard |
-| Term 1 | July | Week 07 | Module 4: Hazardous Gas & Air Safety Array | MQ-2 Smoke & MQ-3 Alcohol Vapor Gas Sensors | Kitchen Fire Smoke Node | Breathalyzer Demo Gauge | Workshop Fume Extractor | Flammable Leak Cutoff | Garage Gas Alert |
-| Term 1 | August | Week 08 | Module 4: Hazardous Gas & Air Safety Array | MQ-4 Methane, MQ-5 LPG & MQ-6 Propane Sensors | Kitchen Cylinder Leak Alert | Natural Gas Pipeline Node | Auto Exhaust Relay Fan | Gas Valve Safety Trigger | Dual-Gas Kitchen Pod |
-| Term 1 | August | Week 09 | Module 4: Hazardous Gas & Air Safety Array | MQ-7 Carbon Monoxide, MQ-8 Hydrogen & MQ-135 Air Quality | Classroom Air Quality Index | Exhaust CO Danger Siren | Battery Room H2 Guard | City Smog Data Logger | Smart Ventilation Trigger |
-| Term 1 | August | Week 10 | Module 5: 6-Axis IMU, GPS & Cellular Telemetry | MPU6050 6-Axis Gyroscope & Accelerometer | Self-Balancing 2-Wheel Bot | 3D Orientation Visualizer | Hand-Gesture Drone Stick | Vibration Fault Analyzer | Gimbal Horizon Stabilizer |
-| Term 1 | September | Week 11 | Module 5: 6-Axis IMU, GPS & Cellular Telemetry | GPS Satellite Module GY-NEO6MV2 / NEO-8M | Outdoor Speedometer OLED | Geofence Boundary Alarm | Walking Route SD Logger | Vehicle Locator Ping | Satellite Clock Sync |
-| Term 1 | September | Week 12 | Module 5: 6-Axis IMU, GPS & Cellular Telemetry | GSM / GPRS Cellular Module SIM900 | SMS Gas-Leak Alert System | Missed-Call Pump Starter | GPS-over-SMS Tracker | Remote SMS Temperature | Intruder Call Alert |
-| Term 1 | October | Week 13 | Module 6: 2-Layer PCB Engineering | 2-Layer PCB Design, Ground Pours & Gerber Export | 2-Layer ESP32 Sensor Shield | Dual-Side Motor Controller | Compact Power Distribution | Eagle/KiCad DRC Cleanout | Gerber Fabrication Package |
-| Term 1 | October | Week 14 | Module 6: 2-Layer PCB Engineering | BGA Desoldering Wick, Sn63/Pb37 Paste & Rework | Fine-Pitch SMD Soldering | PCB Pad Rescue Lab | Clean Bridge Removal | Heat-Gun SMD Reflow | Oscilloscope Rail QA |
-| Term 2 | November | Week 15 | Module 7: Raspberry Pi Linux & SBC Systems | Raspberry Pi 3 Model B+ & 16GB microSDXC Setup | Headless SSH Lab Server | Python GPIO Traffic Pod | Local Flask Sensor Web | Cron Job Data Logger | Networked Door Monitor |
-| Term 2 | November | Week 16 | Module 7: Raspberry Pi Linux & SBC Systems | Raspberry Pi 4 Model B & Raspberry Pi 5 | High-Speed SQLite Dashboard | Dual-Display Kiosk Console | Multi-Client MQTT Broker | USB Telemetry Recorder | Automated Lab Monitor Hub |
-| Term 2 | December | Week 17 | Module 7: Raspberry Pi Linux & SBC Systems | Raspberry Pi Zero, Zero W & Zero 2 W | Pocket Wi-Fi Air Monitor | Compact GPS Field Logger | Mini Time-Lapse Trigger | Zero-W BLE Presence Hub | Portable Network Ping Tool |
-| Term 2 | December | Week 18 | Module 8: Hybrid SBC-MCU Automation | Raspberry Pi + Arduino Mega USB Serial Bridge | Real-Time Hydroponics Hub | Smart Energy & Relay Panel | Multi-Room Weather Server | Web-Controlled Tank Bot | Automated Lab Bench Console |
-| Term 2 | December | Week 19 | Module 8: Hybrid SBC-MCU Automation | Mini Mic Pro, Web Dashboard & Telemetry Alerts | Voice-Narrated Lab Demo | Audio-Annotated Scope Lab | Classroom Showcase Cast | Remote Status Web Panel | Wireless Presenter Setup |
-| Term 2 | January | Week 20 | Module 9: Multi-Part Fabrication & Tools | Multi-Part 3D Enclosure Engineering | Snap-Fit Pi 5 Vented Case | Multi-Piece GPS Housing | Gasketed Gas Monitor Pod | Cable-Routed Gimbal Mount | Modular Drone Landing Feet |
-| Term 2 | January | Week 21 | Module 9: Multi-Part Fabrication & Tools | Tin Snips, Claw/Ball Pein Hammers, Air Blower & Sewing Kit | Sheet-Metal Shield Cover | Riveted Aluminum Brackets | Dust-Free Bench Blower | Stitched Wearable Pouch | Soft Sensor Harness |
-| Term 2 | January | Week 22 | Module 9: Multi-Part Fabrication & Tools | Detail Pen Knife, Electric Tools & Oscilloscope Diagnostics | Stencil Solder-Paste Frame | Calibrated Chassis Tolerances | Signal-Integrity Enclosure | Vibration-Damped Mounts | Lab Tool Maintenance |
-| Term 2 | January | Week 23 | Module 10: DIY Drone Engineering | DIY Drone Kit: Airframe, CW/CCW Motors & Prop Guards | Balanced Frame Construction | Motor Spin Direction Check | Prop-Guard Safety Rig | Power Distribution Wiring | Landing Gear Shock Test |
-| Term 2 | February | Week 24 | Module 10: DIY Drone Engineering | DIY Drone Kit: STM32 Flight Controller, IMU & Barometer | Betaflight Accelerometer Trim | Barometer Altitude Lock Check | 6-Channel Radio Failsafe Test | Receiver Channel Mapping | Arming & Pre-Flight Lock |
-| Term 2 | February | Week 25 | Module 10: DIY Drone Engineering | DIY Drone Kit: LiPo Balance Charging, Safety Bag & ESC Test | Oscilloscope ESC PWM Check | LiPo Cell Voltage Balance | Fireproof Bag Storage Protocol | Caged Hover Stability Test | Tethered Throttle Tuning |
-| Term 2 | February | Week 26 | Module 11: Specialized STEM Application Kits | Aerospace STEM Kit | Altitude Pressure Telemetry | Wind-Tunnel Thrust Rig | Attitude Gyro Mockup | Pitch-Roll Control Surface | Launch Angle Logger |
-| Term 2 | March | Week 27 | Module 11: Specialized STEM Application Kits | Bio-Tech & Other STEM Application Kits | Environmental Incubator Pod | Automated Nutrient Mixer | Turbidity Light Comparator | Optical Growth Logger | Smart Lab Sample Timer |
-| Term 2 | March | Week 28 | Module 12: Flagship Systems Integration | Integrated Multi-Node IoT, Robotics & Drone Capstone | Campus Air & Gas Network | GPS/GSM Emergency Rover | Raspberry Pi Lab Server | Custom 2-Layer PCB Node | Calibrated Quadcopter Demo |
+**Focus:** Electronics Engineering & Smart School Innovation
+
+**Learning objective:** Design electronic circuits, integrate hardware and software, and develop reliable school automation systems.
+
+**Primary boards:** ESP32 / Raspberry Pi / Arduino Mega.
+
+**Annual plan:** 28 core lectures (Term 1: 1–14, Term 2: 15–28) + 4 flexible reserve lectures; 70–90 minutes weekly. Lectures 1–7 cover electronics foundations (25% of core lectures); 8–28 cover modern electronics, programming, automation, robotics and IoT (75%).
+
+[Master curriculum](../FRAMEWORK-AND-GUIDES/ELECTRONICS-ROBOTICS-CURRICULUM-CLASSES-5-TO-9.md)
+
+## Term 1 — Circuit Engineering & Advanced Embedded Systems
+
+| Lecture | Module | Concept | What to teach | Components & boards | Practical project |
+| --- | --- | --- | --- | --- | --- |
+| 1–2 | Analog Circuit Design | Amplification and filtering | Transistor biasing, signal amplification, RC filters | BC547, LM358, resistors, capacitors, microphone module | Microphone signal amplifier |
+| 3–4 | Power Electronics | Load control and circuit protection | MOSFET drivers, PWM, flyback protection, fuses and decoupling | Logic-level MOSFET, compatible gate driver, diodes, fuse, capacitors | Protected motor controller |
+| 5–7 | Electronic Circuit Engineering | Circuit design and diagnostics | Component selection, schematics, PCB layouts and oscilloscope measurements | Resistors, capacitors, transistors, oscilloscope, KiCad | Custom sensor controller PCB design |
+| 8–10 | Single-Board Computers | Hardware and software integration | Raspberry Pi, Linux, Python, GPIO and serial communication | Raspberry Pi 4, ESP32, sensors | Local smart device controller |
+| 11–14 | Advanced IoT Systems | Centralized device management | APIs, databases, sensor logging, graphs and dashboards | Raspberry Pi, ESP32, environmental sensors | Central school monitoring dashboard |
+
+## Term 2 — Smart Systems & School Engineering
+
+| Lecture | Module | Concept | What to teach | Components & boards | Practical project |
+| --- | --- | --- | --- | --- | --- |
+| 15–17 | System Reliability | Reliable automation | Offline operation, saved settings, recovery, authentication | ESP32, Raspberry Pi, RTC where needed | Reliable smart school bell |
+| 18–20 | Intelligent Security | Digital access control | Passwords, RFID, camera-based recognition and permissions | Keypad, RC522, Raspberry Pi camera, servo | Intelligent access-control model (optional consent-based face recognition demo or object recognition alternative) |
+| 21–22 | Integrated Automation | Multiple connected systems | Sensor networks, central control and remote commands | ESP32, Raspberry Pi, sensors, relay modules | Smart science laboratory |
+| 23–24 | Product Engineering | Electronic product assembly | PCB assembly, connectors, enclosures, testing and maintenance | PCB or perfboard, multimeter, soldering tools | Installation-ready prototype |
+| 25–28 | School Innovation | Complete system engineering | Problem identification, design, construction, reliability and documentation | Components selected according to project | Student-designed school solution |
+
+**Reserve:** Use four additional sessions for prerequisite diagnostics, missed sessions, revision or unfinished projects. Reuse earlier components in new applications rather than repeating full lessons.
+
+**Implementation:** Projects are planned educational prototypes, not completed or approved installations. Check actual stock, pinouts, power budgets and voltage compatibility before each session. Use protected low-voltage supplies, current-limiting resistors, suitable motor/servo power and common ground where required. No student mains wiring, exposed mains testing or lithium-cell assembly. Soldering and workshop tools require adult supervision. Real school connections require qualified adult installation, safety and reliability approval. Camera/recognition is optional, consent-based and restricted to demo models; do not collect student biometric records or use it for actual access control.

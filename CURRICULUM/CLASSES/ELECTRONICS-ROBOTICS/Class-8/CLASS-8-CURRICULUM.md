@@ -1,34 +1,35 @@
 # Class 8 Electronics & Robotics Curriculum
 
-| Term | Month | Week | Module | Component / Topic | Project 1 | Project 2 | Project 3 | Project 4 | Project 5 |
-|---|---|---|---|---|---|---|---|---|---|
-| Term 1 | June | Week 01 | Module 1: Safety, Power & Core Verification | Safety Gear, DMM Power Audit & FEDUS 12V 1.5A SMPS | SMPS Ripple-Safe Bench | Motor Rail Load Check | PPE Safety Drill | Short-Protected Hub | Multi-Rail Current Log |
-| Term 1 | June | Week 01 | Module 1: Safety, Power & Core Verification | AC vs DC, Resistor, Breadboard & LEDs, Switches, Potentiometer & LDR, Capacitor, Diode, Transistor | Precision Divider Bridge | RC Debounce Circuit | Full-Wave Diode Steering | BJT Push-Pull Stage | Calibrated Light Relay |
-| Term 1 | June | Week 02 | Module 2: Bare Analog & Digital ICs | Dual Op-Amp IC LM358 & Bare Electret Mic Capsule | Custom Sound Preamplifier | Thermistor Gain Amplifier | Dark-Activated Op-Amp | Audio Peak Meter | Piezo Signal Booster |
-| Term 1 | June | Week 02 | Module 2: Bare Analog & Digital ICs | Dual Voltage Comparator IC LM393 | DIY Rain Sensor Clone | Window Voltage Detector | Custom LDR Night Switch | Battery Low-Volt Cutoff | Adjustable Fire Alarm |
-| Term 1 | June | Week 03 | Module 2: Bare Analog & Digital ICs | Bare 5V SPDT Relay & Flyback Diode Driver | DIY Opto/BJT Relay Board | Latching Safety Cutout | Two-Way Motor Reverser | Sound-Triggered AC Mock | High-Load Solenoid Switch |
-| Term 1 | July | Week 04 | Module 2: Bare Analog & Digital ICs | Logic-Level N-Channel MOSFET IRLZ44N / IRF540N | Cool High-Current Pump | PWM 12V Motor Dimmer | High-Power LED Driver | Fast Relay Replacement | Battery Load Tester |
-| Term 1 | July | Week 05 | Module 2: Bare Analog & Digital ICs | Shift Register IC 74HC595 | 8-LED Knight Chaser | 3-Pin 7-Segment Driver | Binary Counter Display | 16-LED Bargraph Expander | Cascaded Light Matrix |
-| Term 1 | July | Week 06 | Module 2: Bare Analog & Digital ICs | Bare ULN2003A Darlington Array & Bare L293D H-Bridge IC | Breadboard Stepper Driver | 7-Channel LED Sink Array | DIY Dual Motor Driver | Bare Relay Array Driver | Bidirectional Conveyor |
-| Term 1 | July | Week 07 | Module 3: Multi-Bus Microcontrollers & Arrays | Arduino Mega 2560 Multi-Sensor Architecture | 16-Sensor Greenhouse Hub | Multi-UART Debug Bridge | Traffic & Pedestrian Grid | 3-Arm Coordinated Rig | Full Lab Monitor Console |
-| Term 1 | August | Week 08 | Module 3: Multi-Bus Microcontrollers & Arrays | 8-Channel IR Tracking Sensor Array | High-Speed PID Line Bot | Intersection Maze Solver | Conveyor Package Counter | Edge-Detection Guard | Automated Mail Cart |
-| Term 1 | August | Week 09 | Module 4: Graphical OLED & Multi-Touch UI | 0.96-inch & 0.91-inch I2C OLED Displays SSD1306 | Live Sensor Oscillograph | Compact Menu UI Gauge | Animated Eye Robot Face | Bluetooth Chat Terminal | Digital Compass Screen |
-| Term 1 | August | Week 10 | Module 4: Graphical OLED & Multi-Touch UI | 12-Channel Capacitive Touch Module MPR121 | Paper Fruit Piano | 12-Key Touch Keypad | Interactive Art Wall | Password Touch Tile | Touch Lamp Matrix |
-| Term 1 | September | Week 11 | Module 5: High-Power Relays & Fluid Telemetry | Turbine Water Flow Sensor | Liter-Meter Tap Monitor | Automated Tank Shutoff | Drip Irrigation Totalizer | Leak Pipe Detector | Water-Waste Dashboard |
-| Term 1 | September | Week 12 | Module 5: High-Power Relays & Fluid Telemetry | 4-Channel & 8-Channel Optocoupler Relay Modules | 4-Zone Smart Classroom | 8-Relay PLC Sequencer | Scheduled Bell & Lights | Pump & Valve Controller | Relay Matrix Light Show |
-| Term 1 | October | Week 13 | Module 6: High-Current Robotics & Multi-Servo | L298P High-Power Motor Shield | Heavy Metal-Gear Rover | Dual-Motor Line Bot | Bluetooth Tank Drive | Self-Contained Tug Bot | Ultrasonic Maze Car |
-| Term 1 | October | Week 14 | Module 6: High-Current Robotics & Multi-Servo | PCA9685 16-Channel I2C PWM / Servo Driver | 6-Legged Hexapod Walker | 4-DOF Robot Gripper Arm | Synchronized Animatronic | 12-Servo Dance Line | Solar Tracking Array |
-| Term 2 | November | Week 15 | Module 7: Wi-Fi IoT with ESP8266 | NodeMCU v3 ESP8266 | Wi-Fi LED Web Toggle | Live Room Temp Webpage | Phone-Controlled Rover | MQTT Door Alert | Remote Sensor Logger |
-| Term 2 | November | Week 16 | Module 7: Wi-Fi IoT with ESP8266 | WeMos D1 R2 ESP8266 | Smart Relay Web Console | Automated Wi-Fi Plant Care | Online Crowd Counter | Remote Bell Trigger | Cloud Soil Dashboard |
-| Term 2 | December | Week 17 | Module 8: Long-Range RF & Motion Telemetry | NRF24L01+PA+LNA 2.4 GHz Long-Range RF | 500m Weather Telemetry | Joystick RC Rover Link | Two-Way Campus Pager | Multi-Node Sensor Mesh | Wireless E-Stop Switch |
-| Term 2 | December | Week 18 | Module 8: Motion & Magnetic Navigation | ADXL345 3-Axis Digital Accelerometer | Earthquake Shake Logger | Drop-Impact Package Monitor | Gesture-Tilt Rover | Spirit-Level Digital Bar | Fall-Detection Badge |
-| Term 2 | December | Week 19 | Module 8: Motion & Magnetic Navigation | 3-Axis Digital Magnetometer HMC5883L / QMC5883L | OLED Digital Compass | Heading-Hold Robot Car | Metal Door Open Detector | Magnetic Field Mapper | Auto North-Aligning Dish |
-| Term 2 | January | Week 20 | Module 9: Power Conversion & Lithium Charging | LM2596 DC-DC Buck Step-Down Converter | Adjustable Bench Power Box | 12V-to-5V High-Amp Rail | Servo Brownout Eliminator | Solar Panel Buck Supply | Portable Field Regulator |
-| Term 2 | January | Week 21 | Module 9: Power Conversion & Lithium Charging | TP4056 USB-C Charger & 3.7V 1200mAh LiPo Cells | Rechargeable Wearable Node | Pocket ESP8266 Sensor | Protected LiPo Torch | Portable Pulse Pod | Self-Powered BLE Beacon |
-| Term 2 | January | Week 22 | Module 9: Power Conversion & Lithium Charging | 18650 Li-ion Cells, 2/3-Slot Holders & Smart Chargers | 7.4V High-Torque Rover | 11.1V Robot Arm Supply | 8-Slot Battery Capacity Audit | Portable IoT Field Pack | Swappable Bot Power Cart |
-| Term 2 | January | Week 23 | Module 10: Single-Sided PCB & SMD Rework | Single-Sided PCB Design, Motherboard Holder & Sn63/Pb37 Paste | Custom Motor Shield Layout | 555 Timer Custom PCB | Sensor Hub Breakout Board | Soldered Buck Regulator | Rework & Trace Repair |
-| Term 2 | February | Week 24 | Module 11: Heavy Workshop Machining | Cordless Drill, Drill Press Stand, HSS Bits, Vice & C-Clamps | Perpendicular Motor Brackets | Metal Angle Chassis | Precision Panel Holes | Clamped Acrylic Cuts | Bolted Robot Frame |
-| Term 2 | February | Week 25 | Module 11: Heavy Workshop Machining | Cordless & 130W Rotary Multitools + Diamond Needle Files | Trimmed 3D Print Fit | Engraved Acrylic Faceplate | Cut Custom PCB Outlines | Slotted Aluminum Brackets | Deburred Enclosure Ports |
-| Term 2 | February | Week 26 | Module 12: Mechanics, Fasteners & Cable Management | Pliers, ESD Tweezers, Spanners, Wrench, Allen Keys & M4/M5/M6 Hardware | Bolted Rover Suspension | ESD Safe IC Placement | Multi-Tier Bot Deck | Cable-Tied Harness Loom | Serviceable Chassis Hinges |
-| Term 2 | March | Week 27 | Module 12: Mechanics, Fasteners & Cable Management | Gas Lighter Refill & Dual-Temp Heat Gun | Clean Heat-Shrink Bus | Sealed Outdoor Sensor Probes | Molded Acrylic Bend | Insulated Battery Pack | Strain-Relief Harness |
-| Term 2 | March | Week 28 | Module 13: Class 8 Integrated Robotics Capstone | Autonomous 8-IR + Telemetry + 3D Enclosure System | RFID Lab Tool Kiosk | Auto-Watering Pump Hub | Long-Range NRF Rover | OLED Compass Explorer | 8-Relay Lab Controller |
+**Focus:** Advanced Electronics, Robotics & Smart Systems
+
+**Learning objective:** Understand advanced electronic components and design reliable connected systems.
+
+**Primary boards:** ESP32 / Arduino Mega / ESP32-CAM.
+
+**Annual plan:** 28 core lectures (Term 1: 1–14, Term 2: 15–28) + 4 flexible reserve lectures; 70–90 minutes weekly. Lectures 1–7 cover electronics foundations (25% of core lectures); 8–28 cover modern electronics, programming, automation, robotics and IoT (75%).
+
+[Master curriculum](../FRAMEWORK-AND-GUIDES/ELECTRONICS-ROBOTICS-CURRICULUM-CLASSES-5-TO-9.md)
+
+## Term 1 — Analog Electronics & System Design
+
+| Lecture | Module | Concept | What to teach | Components & boards | Practical project |
+| --- | --- | --- | --- | --- | --- |
+| 1–3 | Semiconductor & Magnetic Components | Efficient switching and magnetic energy | MOSFET operation, inductor, PWM, motor switching | IRLZ44N with suitable gate drive, inductor, diode, DC motor | Electronic motor speed controller |
+| 4–5 | Analog Electronics | Amplification and comparison | Op-amp, comparator, reference voltage and sensor signals | LM358, LM393, potentiometer, LDR | Adjustable environmental alarm |
+| 6–7 | Power Management | DC voltage conversion | Buck/boost conversion, efficiency, current limits and battery protection | LM2596, MT3608, protected battery pack | Portable power module |
+| 8–10 | Advanced Microcontrollers | Multi-device communication | Arduino Mega, multiple inputs, UART, I2C and SPI | Arduino Mega, ESP32, sensors, OLED, level shifters where needed | Multi-sensor controller |
+| 11–14 | Advanced IoT | Connected device networks | MQTT, multiple devices, dashboards and fault handling | ESP32 boards, DHT22, PIR, LDR | Smart classroom monitoring network |
+
+## Term 2 — Robotics & Electronic Product Development
+
+| Lecture | Module | Concept | What to teach | Components & boards | Practical project |
+| --- | --- | --- | --- | --- | --- |
+| 15–17 | Autonomous Robotics | Feedback and navigation | Line detection, motor correction, sensor calibration | IR sensor array, TB6612FNG, BO motors, ESP32 | Autonomous line-following robot |
+| 18–19 | Camera Electronics | Digital image capture | Camera modules, image data and local streaming | ESP32-CAM, suitable power supply | Object inspection station |
+| 20–22 | Smart Displays | Wireless information display | LED matrix, scrolling text, wireless updates and scheduling | ESP32, MAX7219 LED matrix, suitable level shifting and supply | Smart digital notice board |
+| 23–24 | Fabrication | Permanent circuit construction | Soldering, perfboard, connectors and enclosure design | Perfboard, soldering tools, connectors | Smart device enclosure and circuit |
+| 25–28 | School Innovation | Product development | System design, construction, reliability and improvement | Previously learned components | Custom smart school product |
+
+**Reserve:** Use four additional sessions for prerequisite diagnostics, missed sessions, revision or unfinished projects. Reuse earlier components in new applications rather than repeating full lessons.
+
+**Implementation:** Projects are planned educational prototypes, not completed or approved installations. Check actual stock, pinouts, power budgets and voltage compatibility before each session. Use protected low-voltage supplies, current-limiting resistors, suitable motor/servo power and common ground where required. No student mains wiring, exposed mains testing or lithium-cell assembly. Soldering and workshop tools require adult supervision. Real school connections require qualified adult installation, safety and reliability approval. Camera/recognition is optional, consent-based and restricted to demo models; do not collect student biometric records or use it for actual access control.
