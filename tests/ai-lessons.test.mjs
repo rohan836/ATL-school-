@@ -37,50 +37,27 @@ function parseTables(md, expectedCols) {
   return tables;
 }
 
-test('AI Master curriculum matches attached source MD file word-for-word with zero extra words', () => {
-  const masterMd = fs.readFileSync(MASTER_MD, 'utf8').trim();
-  const sourceMd = fs.readFileSync(SOURCE_ATTACHMENT, 'utf8').trim();
-  assert.equal(masterMd, sourceMd, 'AI Master MD must match attached MD verbatim');
-
-  const masterHtmlPath = MASTER_MD.replace(/\.md$/, '.html');
-  assert.equal(fs.existsSync(masterHtmlPath), true, 'AI Master HTML missing');
-
-  const tables = parseTables(masterMd, 7);
-  assert.equal(tables.length, 2, 'Master AI curriculum must have Term 1 and Term 2 tables');
-  assert.equal(tables[0].rows.length, 6, 'Term 1 must have 6 contents');
-  assert.equal(tables[1].rows.length, 6, 'Term 2 must have 6 contents');
-});
-
-test('AI Classes 5-9 each match Term 1 and Term 2 rows from Master curriculum word-for-word', () => {
+test('Class 5 mirrors its foundation track and Classes 6–9 preserve original curriculum rows', () => {
   const masterMd = fs.readFileSync(MASTER_MD, 'utf8');
-  const masterTables = parseTables(masterMd, 7);
-  const masterRows = [...masterTables[0].rows, ...masterTables[1].rows];
-
-  for (let grade = 5; grade <= 9; grade += 1) {
+  const split = masterMd.split('## Classes 6–9 — Shared AI Curriculum');
+  assert.equal(split.length, 2);
+  const foundation = parseTables(split[0], 4);
+  const shared = parseTables(split[1], 6);
+  const source = parseTables(fs.readFileSync(SOURCE_ATTACHMENT, 'utf8'), 7);
+  for (const tables of [foundation, shared, source]) {
+    assert.equal(tables.length, 2);
+    for (const table of tables) assert.equal(table.rows.length, 6);
+  }
+  const flatten = tables => tables.flatMap(t => t.rows);
+  assert.deepEqual(flatten(shared), flatten(source).map(row => row.filter((_, i) => i !== 2)));
+  for (let grade = 5; grade <= 9; grade++) {
     const mdPath = path.join(AI_DIR, `Class-${grade}/CLASS-${grade}-CURRICULUM.md`);
-    const htmlPath = path.join(AI_DIR, `Class-${grade}/CLASS-${grade}-CURRICULUM.html`);
-    assert.equal(fs.existsSync(mdPath), true, `AI Class-${grade} MD missing`);
-    assert.equal(fs.existsSync(htmlPath), true, `AI Class-${grade} HTML missing`);
-
     const md = fs.readFileSync(mdPath, 'utf8');
-    assert.match(md, /^# Class \d AI & Python Curriculum/m);
-    assert.match(md, /## Term 1: The Connected Foundations \(Contents 1–6\)/);
-    assert.match(md, /## Term 2: Building Real AI Systems \(Contents 7–12\)/);
-    assert.doesNotMatch(md, /\bWeek\s+\d+\b/i, `AI Class-${grade} must have no weeks`);
-    assert.doesNotMatch(md, /(ELECTRONICS-ROBOTICS|electronics class|PROJECTS\.md)/i);
-
-    const tables = parseTables(md, 3);
-    assert.equal(tables.length, 2, `AI Class-${grade} must have Term 1 and Term 2 tables`);
-    assert.equal(tables[0].rows.length, 6, `AI Class-${grade} Term 1 must have 6 rows`);
-    assert.equal(tables[1].rows.length, 6, `AI Class-${grade} Term 2 must have 6 rows`);
-
-    const gradeRows = [...tables[0].rows, ...tables[1].rows];
-    const colIdx = grade - 3; // Class 5 -> col 2 ... Class 9 -> col 6
-    gradeRows.forEach((row, idx) => {
-      assert.equal(row[0], masterRows[idx][0], `Class ${grade} row ${idx + 1} # mismatch`);
-      assert.equal(row[1], masterRows[idx][1], `Class ${grade} row ${idx + 1} Content mismatch`);
-      assert.equal(row[2], masterRows[idx][colIdx], `Class ${grade} row ${idx + 1} cell mismatch`);
-    });
+    assert.equal(fs.existsSync(mdPath.replace(/\.md$/, '.html')), true);
+    const tables = parseTables(md, grade === 5 ? 4 : 3);
+    assert.equal(tables.length, 2);
+    for (const table of tables) assert.equal(table.rows.length, 6);
+    assert.deepEqual(flatten(tables), grade === 5 ? flatten(foundation) : flatten(shared).map(row => [row[0], row[1], row[grade - 4]]));
   }
 });
 

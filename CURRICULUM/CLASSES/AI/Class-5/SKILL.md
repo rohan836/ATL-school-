@@ -1,24 +1,28 @@
 ---
 name: teach-class-5-ai
-description: Class 5 AI & Python Curriculum (Term 1 Contents 1-6 and Term 2 Contents 7-12) from Class-5/CLASS-5-CURRICULUM.md.
+description: Teach Class 5 computational thinking, coding and AI foundations using the current Class 5 curriculum.
 ---
 
 # Class 5 AI & Python Curriculum Skill
 
-Use with `../AGENTS.md` and `/.agents/skills/build-ai-lesson/SKILL.md`.
+Use `CLASS-5-CURRICULUM.md` as the source of truth with `../AGENTS.md` and `/.agents/skills/build-ai-lesson/SKILL.md`.
 
-## Term 1: The Connected Foundations (Contents 1–6)
-1. **What Is AI?** *(Fixed Rules vs. Learning from Examples)* — **Concept:** Rules vs. Learning via visual games | **Project:** *AI or Not? Mystery Box Game* (Browser)
-2. **AI Use Cases** *(How AI Solves Real-World Problems)* — **Concept:** AI in games, phones & school life | **Project:** *Smart School Helper Simulator* (Browser)
-3. **Computational Thinking** *(Decomposition, Patterns & Step-by-Step Logic)* — **Concept:** Breaking puzzles into small steps | **Project:** *Emoji Secret Code Breaker* (Jupyter)
-4. **How AI Works** *(Data + Training/Testing + CPU vs. GPU Speed)* — **Concept:** Data fuel + 1-worker CPU vs. 100-worker GPU | **Project:** *Clean vs. Messy Data Toy Sorter* (Teachable Machine)
-5. **Programming Basics (Python)** *(ALL taught in every class: `print`, `input`, variables, `if/else`, `loops`)* — **Concept:** Full basics using fun guided templates | **Project:** *Magic 8-Ball Fortune Teller Game* (Jupyter)
-6. **Essential Data Structures** *(Lists & Dictionaries—how Python organizes AI data)* — **Concept:** Lists & key-value pairs with simple items | **Project:** *Random Superhero Team Maker* (Jupyter)
+## Term 1: Computational Thinking & Programming
 
-## Term 2: Building Real AI Systems (Contents 7–12)
-7. **Machine Learning** *(Training a computer to predict & classify from data)* — **Concept:** Teaching by showing examples & testing | **Project:** *Rock-Paper-Scissors Webcam AI* (Teachable Machine)
-8. **Computer Vision** *(How computers see pixels, faces, hands & objects)* — **Concept:** Pixels, RGB colors & visual detection | **Project:** *RGB Color Mixer & Emoji Detector* (Jupyter)
-9. **NLP & Chatbots** *(How computers clean, understand & reply to human text)* — **Concept:** Keyword rules & smart text matching | **Project:** *Funny School Helpdesk Chatbot* (Jupyter)
-10. **Deep Learning** *(How multi-layer neural networks spot complex patterns)* — **Concept:** Clue-layers & brain-neuron intuition | **Project:** *Draw-a-Digit Neural Net Game* (Browser/Jupyter)
-11. **Generative AI & Prompting** *(How modern LLMs predict tokens & follow clear prompts)* — **Concept:** Next-word guessing + clear prompt rules | **Project:** *AI Riddle & Comic Story Co-Writer* (Browser)
-12. **AI Safety & Ethics** *(Testing hallucinations, dataset bias & digital privacy)* — **Concept:** Catching confident wrong answers & privacy | **Project:** *Trick-Riddle AI Lie Detector* (Browser)
+1. **Introduction to AI** — Intelligence, rules vs. learning, everyday AI. **Project:** AI or Not? Game.
+2. **Computational Thinking** — Breaking problems into smaller steps, finding patterns. **Project:** Robot Maze Challenge.
+3. **Algorithms** — Instructions, sequencing, flowcharts. **Project:** Treasure Hunt Algorithm.
+4. **Introduction to Python** — Print, input, variables, basic calculations. **Project:** Smart Calculator.
+5. **Decision Making** — Conditions, comparisons, `if/else`. **Project:** School Quiz Game.
+6. **Loops & Repetition** — Repeating instructions, counting, patterns. **Project:** Turtle Drawing Studio.
+
+## Term 2: Problem Solving & Intelligent Systems
+
+7. **Working with Data** — Lists, dictionaries, organizing information. **Project:** Student Marks Calculator.
+8. **Searching & Sorting** — Finding items, arranging numbers, comparing solutions. **Project:** Digital Library Search.
+9. **Functions & Debugging** — Reusable instructions, finding and fixing mistakes. **Project:** Build Your Own Mini-Game.
+10. **Machine Learning** — Examples, labels, training and predictions. **Project:** Classroom Object Recognizer.
+11. **Computer Vision** — Images, colours, camera-based recognition. **Project:** Hand Gesture-Controlled Game.
+12. **Generative AI & Responsible AI** — Prompts, creativity, checking answers and privacy. **Project:** AI Story & Quiz Creator.
+
+Use visual activities before coding, short guided examples, and independent practice. Use fictional marks and non-identifying objects; avoid collecting student personal information or storing camera footage. Suggested emphasis: 40% computational thinking and algorithms, 35% coding, 25% AI applications.
