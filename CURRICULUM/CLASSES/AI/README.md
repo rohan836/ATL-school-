@@ -7,7 +7,7 @@
 
 | Class | Files |
 |---|---|
-| **Class 5** | [Curriculum](Class-5/CLASS-5-CURRICULUM.md) · [HTML](Class-5/CLASS-5-CURRICULUM.html) · [Skill](Class-5/SKILL.md) |
+| **Class 5** | [Curriculum](Class-5/CLASS-5-CURRICULUM.md) · [HTML](Class-5/CLASS-5-CURRICULUM.html) · [Skill](Class-5/SKILL.md) · [Complete course](Class-5/COURSE-CONTENT/README.md) |
 | **Class 6** | [Curriculum](Class-6/CLASS-6-CURRICULUM.md) · [HTML](Class-6/CLASS-6-CURRICULUM.html) · [Skill](Class-6/SKILL.md) |
 | **Class 7** | [Curriculum](Class-7/CLASS-7-CURRICULUM.md) · [HTML](Class-7/CLASS-7-CURRICULUM.html) · [Skill](Class-7/SKILL.md) |
 | **Class 8** | [Curriculum](Class-8/CLASS-8-CURRICULUM.md) · [HTML](Class-8/CLASS-8-CURRICULUM.html) · [Skill](Class-8/SKILL.md) |

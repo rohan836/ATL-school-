@@ -26,3 +26,7 @@ Use `CLASS-5-CURRICULUM.md` as the source of truth with `../AGENTS.md` and `/.ag
 12. **Generative AI & Responsible AI** — Prompts, creativity, checking answers and privacy. **Project:** AI Story & Quiz Creator.
 
 Use visual activities before coding, short guided examples, and independent practice. Use fictional marks and non-identifying objects; avoid collecting student personal information or storing camera footage. Suggested emphasis: 40% computational thinking and algorithms, 35% coding, 25% AI applications.
+
+## Ready-to-teach course
+
+Open [course content](COURSE-CONTENT/README.md), then the target module's teacher guide, interactive lesson and project tutorial. Follow lectures 1–28; use four reserve sessions for revision and unfinished projects. Assess with the course rubric. Never substitute real private student records for fictional data.

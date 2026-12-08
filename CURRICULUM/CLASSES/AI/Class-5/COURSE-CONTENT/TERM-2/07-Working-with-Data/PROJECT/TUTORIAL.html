@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Student Marks Calculator</title><link rel="stylesheet" href="../../../SHARED-RESOURCES/style.css"></head><body><main><p><a href="../../../INDEX.html">Course home</a></p><header><p class="note">CLASS 5 · COMPUTATIONAL THINKING, CODING &amp; AI</p><h1>Student Marks Calculator</h1></header><p><a href="../LESSON.html">Back to lesson</a> · <a href="README.md">Project files</a></p><section><h2>What you will build</h2><p>Store and summarize a small fictional dataset using lists and dictionaries.</p><h2>Steps</h2><ol><li>Open STARTER.ipynb. Create a list of three invented marks.</li><li>Use sum and len to calculate an average, then append a mark.</li><li>Create a dictionary mapping subjects to marks.</li><li>Calculate total, average and highest mark; test another fictional record.</li></ol><p><a href="STARTER.ipynb" download>Open or save starter notebook</a>. In Jupyter, click a cell and press Shift+Enter.</p></section><section><h2>Step 1 — Run a small example</h2><pre><code>marks = [8, 6, 10]
+print(marks[0])
+print(sum(marks) / len(marks))</code></pre><button type="button" class="copy">Copy code</button></section><section><h2>Build the project</h2><p>Try the starter before revealing the complete code.</p><pre><code>marks = {'Math': 8, 'Science': 6, 'English': 10}
+# TODO: calculate total, average and highest.
+print(marks['Math'])</code></pre><button type="button" class="copy">Copy code</button><details><summary>Reveal working solution</summary><pre><code>marks = {'Math': 8, 'Science': 6, 'English': 10}
+values = list(marks.values())
+print('Total:', sum(values))
+print('Average:', sum(values) / len(values))
+print('Highest:', max(values))
+marks['Art'] = 8
+print('Updated average:', sum(marks.values()) / len(marks))</code></pre><button type="button" class="copy">Copy code</button></details><h3>What the code does</h3><ul><li>The dictionary links each fictional subject to a mark.</li><li>values() returns its marks; list collects them in order.</li><li>sum, len and max summarize values; the new key Art adds another subject.</li></ul><h3>Expected output</h3><p>Total 24, Average 8.0, Highest 10, Updated average 8.0.</p><h3>Test cases</h3><pre><code>assert sum([8,6,10]) == 24
+assert sum([8,6,10])/3 == 8
+assert max([8,6,10]) == 10
+print('Data checks passed')</code></pre><button type="button" class="copy">Copy code</button><p>Common mistakes: missing quotes, wrong indentation, text instead of a number, or running cells in the wrong order. Read the error, fix it and run again.</p><h3>Independent challenge</h3><p>Add a lowest-mark calculation using min.</p></section></main><script>document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{const t=b.previousElementSibling.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copied';}catch(e){const range=document.createRange();range.selectNodeContents(b.previousElementSibling);const sel=getSelection();sel.removeAllRanges();sel.addRange(range);b.textContent='Selected — use Ctrl+C';}}));</script></body></html>

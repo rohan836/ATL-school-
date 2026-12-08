@@ -13,6 +13,8 @@ Use this skill when planning, updating, or facilitating any AI & Python session 
 
 ## 2. Curriculum File Rules
 - **Master File:** Contains a distinct Class 5 foundation track and the unchanged shared curriculum for Classes 6–9.
-- **Per-Class Files:** Mirror the appropriate master track verbatim: four columns for Class 5, existing three columns for Classes 6–9.
+- **Per-Class Files:** Mirror the appropriate master track verbatim: seven columns for Class 5, existing three columns for Classes 6–9.
 - **Strict Separation & Zero Clutter:** Never add extra words to the curriculum files, never create `PROJECTS.md` files, and never reference external Electronics classes.
 - **Regenerate HTML:** Run `python3 CURRICULUM/build_html.py` after Markdown edits.
+
+- For Class 5, use `Class-5/COURSE-CONTENT/README.md` (within AI) and the module's ready-to-teach materials. Preserve authored interactive pages separately from Markdown reading copies.

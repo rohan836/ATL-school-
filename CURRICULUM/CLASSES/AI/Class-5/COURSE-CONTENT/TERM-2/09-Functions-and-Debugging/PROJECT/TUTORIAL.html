@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Build Your Own Mini-Game</title><link rel="stylesheet" href="../../../SHARED-RESOURCES/style.css"></head><body><main><p><a href="../../../INDEX.html">Course home</a></p><header><p class="note">CLASS 5 · COMPUTATIONAL THINKING, CODING &amp; AI</p><h1>Build Your Own Mini-Game</h1></header><p><a href="../LESSON.html">Back to lesson</a> · <a href="README.md">Project files</a></p><section><h2>What you will build</h2><p>Build a small game using reusable functions and verify it with test cases.</p><h2>Steps</h2><ol><li>Define feedback(guess, secret) returning 'Higher', 'Lower' or 'Correct'.</li><li>Use three known test cases before starting the game.</li><li>Create a short game loop with at most five guesses.</li><li>Change the secret or maximum guesses and test both winning and losing.</li></ol><p><a href="STARTER.ipynb" download>Open or save starter notebook</a>. In Jupyter, click a cell and press Shift+Enter.</p></section><section><h2>Step 1 — Run a small example</h2><pre><code>def double(n):
+    return n * 2
+print(double(4))</code></pre><button type="button" class="copy">Copy code</button></section><section><h2>Build the project</h2><p>Try the starter before revealing the complete code.</p><pre><code>def feedback(guess, secret):
+    # TODO: return Higher, Lower or Correct.
+    return 'Try again'
+print(feedback(3, 7))
+# TODO: add a game loop with five guesses.</code></pre><button type="button" class="copy">Copy code</button><details><summary>Reveal working solution</summary><pre><code>def feedback(guess, secret):
+    if guess &lt; secret:
+        return 'Higher'
+    if guess &gt; secret:
+        return 'Lower'
+    return 'Correct'
+
+secret = 7
+for attempt in range(5):
+    raw = input('Guess a number 1 to 10: ').strip()
+    if not raw.isdigit():
+        print('Enter a whole number')
+        continue
+    guess = int(raw)
+    result = feedback(guess, secret)
+    print(result)
+    if result == 'Correct':
+        break
+else:
+    print('Game over. Secret:', secret)</code></pre><button type="button" class="copy">Copy code</button></details><h3>What the code does</h3><ul><li>feedback receives two values and returns one of three strings.</li><li>The loop limits attempts; isdigit checks input before converting to int.</li><li>break ends the loop on a win; the loop's else runs only when it finishes without break.</li></ul><h3>Expected output</h3><p>Guess 3 → Higher; 9 → Lower; 7 → Correct and ends the game. Five unsuccessful attempts reveal the secret.</p><h3>Test cases</h3><pre><code>def feedback(guess, secret):
+    if guess &lt; secret:
+        return 'Higher'
+    if guess &gt; secret:
+        return 'Lower'
+    return 'Correct'
+assert feedback(3,7) == 'Higher'
+assert feedback(9,7) == 'Lower'
+assert feedback(7,7) == 'Correct'
+print('All feedback cases passed')</code></pre><button type="button" class="copy">Copy code</button><p>Common mistakes: missing quotes, wrong indentation, text instead of a number, or running cells in the wrong order. Read the error, fix it and run again.</p><h3>Independent challenge</h3><p>Change the maximum attempts to three and test winning and losing.</p></section></main><script>document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{const t=b.previousElementSibling.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copied';}catch(e){const range=document.createRange();range.selectNodeContents(b.previousElementSibling);const sel=getSelection();sel.removeAllRanges();sel.addRange(range);b.textContent='Selected — use Ctrl+C';}}));</script></body></html>

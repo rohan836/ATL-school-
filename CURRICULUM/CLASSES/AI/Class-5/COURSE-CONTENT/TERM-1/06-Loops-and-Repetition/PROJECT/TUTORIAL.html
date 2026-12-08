@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Turtle Drawing Studio</title><link rel="stylesheet" href="../../../SHARED-RESOURCES/style.css"></head><body><main><p><a href="../../../INDEX.html">Course home</a></p><header><p class="note">CLASS 5 · COMPUTATIONAL THINKING, CODING &amp; AI</p><h1>Turtle Drawing Studio</h1></header><p><a href="../LESSON.html">Back to lesson</a> · <a href="README.md">Project files</a></p><section><h2>What you will build</h2><p>Use loops to automate patterns and explain when a loop ends.</p><h2>Steps</h2><ol><li>Open the notebook and run the supplied draw helper (it displays SVG in Jupyter).</li><li>Use a for loop to repeat moving and turning. Start with a square: 4 sides, 90 degrees.</li><li>Change the side count to 3 and turn to 120 degrees; predict and run.</li><li>Add a hexagon and explain why its turn is 60 degrees.</li></ol><p><a href="STARTER.ipynb" download>Open or save starter notebook</a>. In Jupyter, click a cell and press Shift+Enter.</p></section><section><h2>Step 1 — Run a small example</h2><pre><code>for i in range(4):
+    print(i)
+n = 3
+while n &gt; 0:
+    print(n)
+    n -= 1</code></pre><button type="button" class="copy">Copy code</button><h2>Step 2 — Run this supplied helper first</h2><p>Focus on how to use it, not on every implementation detail.</p><pre><code>from math import cos, sin, radians
+from IPython.display import SVG, display
+
+def draw(sides, length, turn):
+    x, y, angle = 160, 160, 0
+    points = [(x, y)]
+    for i in range(sides):
+        x += length * cos(radians(angle))
+        y += length * sin(radians(angle))
+        points.append((x, y))
+        angle += turn
+    coords = ' '.join(f'{a:.2f},{b:.2f}' for a, b in points)
+    display(SVG(f'&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 320 320&quot; width=&quot;320&quot;&gt;&lt;polyline points=&quot;{coords}&quot; fill=&quot;none&quot; stroke=&quot;teal&quot; stroke-width=&quot;3&quot;/&gt;&lt;/svg&gt;'))
+    return points</code></pre><button type="button" class="copy">Copy code</button></section><section><h2>Build the project</h2><p>Try the starter before revealing the complete code.</p><pre><code># TODO: draw a square, triangle and hexagon.
+draw(4, 60, 90)</code></pre><button type="button" class="copy">Copy code</button><details><summary>Reveal working solution</summary><pre><code>draw(4, 60, 90)
+draw(3, 60, 120)
+draw(6, 50, 60)</code></pre><button type="button" class="copy">Copy code</button></details><h3>What the code does</h3><ul><li>The supplied helper starts the turtle at (160,160); trigonometry is an implementation detail, not required learning.</li><li>The for loop repeats moving forward and turning. The points list remembers the path.</li><li>draw takes number of sides, side length and external turning angle. A full turn is 360 degrees.</li></ul><h3>Expected output</h3><p>The notebook displays a square, triangle and hexagon. The last point of a square is almost equal to the first.</p><h3>Test cases</h3><pre><code>points = draw(4, 60, 90)
+assert len(points) == 5
+assert abs(points[-1][0] - points[0][0]) &lt; 0.001
+assert abs(points[-1][1] - points[0][1]) &lt; 0.001
+print('Square closes correctly')</code></pre><button type="button" class="copy">Copy code</button><p>Common mistakes: missing quotes, wrong indentation, text instead of a number, or running cells in the wrong order. Read the error, fix it and run again.</p><h3>Independent challenge</h3><p>Draw a pentagon using a turn of 72 degrees.</p></section></main><script>document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{const t=b.previousElementSibling.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copied';}catch(e){const range=document.createRange();range.selectNodeContents(b.previousElementSibling);const sel=getSelection();sel.removeAllRanges();sel.addRange(range);b.textContent='Selected — use Ctrl+C';}}));</script></body></html>

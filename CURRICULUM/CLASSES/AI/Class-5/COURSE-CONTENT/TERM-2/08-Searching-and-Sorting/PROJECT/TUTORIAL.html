@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Digital Library Search</title><link rel="stylesheet" href="../../../SHARED-RESOURCES/style.css"></head><body><main><p><a href="../../../INDEX.html">Course home</a></p><header><p class="note">CLASS 5 · COMPUTATIONAL THINKING, CODING &amp; AI</p><h1>Digital Library Search</h1></header><p><a href="../LESSON.html">Back to lesson</a> · <a href="README.md">Project files</a></p><section><h2>What you will build</h2><p>Find a book by title and compare search and sorting approaches.</p><h2>Steps</h2><ol><li>Create a list of fictional book titles in the starter.</li><li>Search by looping and counting comparisons; test an absent title.</li><li>Sort titles using sorted and use the guided binary search function on that sorted list.</li><li>Compare checks for first, middle, last and absent titles. Explain when binary search helps.</li></ol><p><a href="STARTER.ipynb" download>Open or save starter notebook</a>. In Jupyter, click a cell and press Shift+Enter.</p></section><section><h2>Step 1 — Run a small example</h2><pre><code>books = ['Sun', 'Tree', 'Moon', 'Sea']
+for title in books:
+    if title == 'Moon':
+        print('Found:', title)
+        break</code></pre><button type="button" class="copy">Copy code</button><h2>Step 2 — Run this supplied helper first</h2><p>Focus on how to use it, not on every implementation detail.</p><pre><code>def binary_search(sorted_books, target):
+    low, high = 0, len(sorted_books) - 1
+    checks = 0
+    while low &lt;= high:
+        mid = (low + high) // 2
+        checks += 1
+        if sorted_books[mid] == target:
+            return True, checks
+        if sorted_books[mid] &lt; target:
+            low = mid + 1
+        else:
+            high = mid - 1
+    return False, checks</code></pre><button type="button" class="copy">Copy code</button></section><section><h2>Build the project</h2><p>Try the starter before revealing the complete code.</p><pre><code>books = ['Sun', 'Tree', 'Moon', 'Sea', 'Rain']
+target = 'Moon'
+checks = 0
+found = False
+# TODO: loop through books, count checks, set found and break on match.
+print(found, checks)
+# TODO: sort books and compare binary_search.</code></pre><button type="button" class="copy">Copy code</button><details><summary>Reveal working solution</summary><pre><code>books = ['Sun', 'Tree', 'Moon', 'Sea', 'Rain']
+target = input('Book title (e.g. Moon): ').strip().title()
+checks = 0
+found = False
+for title in books:
+    checks += 1
+    if title == target:
+        found = True
+        break
+print('Linear:', found, checks)
+ordered = sorted(books)
+print('Sorted:', ordered)
+print('Binary:', binary_search(ordered, target))
+# Optional visual bubble-sort trace
+numbers = [4, 1, 3]
+for end in range(len(numbers)-1, 0, -1):
+    for i in range(end):
+        if numbers[i] &gt; numbers[i+1]:
+            numbers[i], numbers[i+1] = numbers[i+1], numbers[i]
+    print('Pass:', numbers)</code></pre><button type="button" class="copy">Copy code</button></details><h3>What the code does</h3><ul><li>The linear loop visits each title and increments checks.</li><li>break stops the loop once found; sorted returns an ordered list.</li><li>The supplied binary_search helper compares the middle and narrows the remaining range. Bubble sort is an optional guided nested-loop trace.</li></ul><h3>Expected output</h3><p>Moon → Linear: True 3; Sorted: ['Moon', 'Rain', 'Sea', 'Sun', 'Tree']; Binary: (True, 2).</p><h3>Test cases</h3><pre><code>assert binary_search(['Moon','Rain','Sea','Sun','Tree'], 'Moon') == (True,2)
+assert binary_search(['Moon','Rain','Sea','Sun','Tree'], 'Star')[0] == False
+assert sorted([4,1,3]) == [1,3,4]
+print('Search checks passed')</code></pre><button type="button" class="copy">Copy code</button><p>Common mistakes: missing quotes, wrong indentation, text instead of a number, or running cells in the wrong order. Read the error, fix it and run again.</p><h3>Independent challenge</h3><p>Try Tree and a missing title; record both comparison counts.</p></section></main><script>document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{const t=b.previousElementSibling.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copied';}catch(e){const range=document.createRange();range.selectNodeContents(b.previousElementSibling);const sel=getSelection();sel.removeAllRanges();sel.addRange(range);b.textContent='Selected — use Ctrl+C';}}));</script></body></html>

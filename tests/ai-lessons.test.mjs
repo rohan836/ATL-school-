@@ -41,7 +41,7 @@ test('Class 5 mirrors its foundation track and Classes 6–9 preserve original c
   const masterMd = fs.readFileSync(MASTER_MD, 'utf8');
   const split = masterMd.split('## Classes 6–9 — Shared AI Curriculum');
   assert.equal(split.length, 2);
-  const foundation = parseTables(split[0], 4);
+  const foundation = parseTables(split[0], 7);
   const shared = parseTables(split[1], 6);
   const source = parseTables(fs.readFileSync(SOURCE_ATTACHMENT, 'utf8'), 7);
   for (const tables of [foundation, shared, source]) {
@@ -54,7 +54,7 @@ test('Class 5 mirrors its foundation track and Classes 6–9 preserve original c
     const mdPath = path.join(AI_DIR, `Class-${grade}/CLASS-${grade}-CURRICULUM.md`);
     const md = fs.readFileSync(mdPath, 'utf8');
     assert.equal(fs.existsSync(mdPath.replace(/\.md$/, '.html')), true);
-    const tables = parseTables(md, grade === 5 ? 4 : 3);
+    const tables = parseTables(md, grade === 5 ? 7 : 3);
     assert.equal(tables.length, 2);
     for (const table of tables) assert.equal(table.rows.length, 6);
     assert.deepEqual(flatten(tables), grade === 5 ? flatten(foundation) : flatten(shared).map(row => [row[0], row[1], row[grade - 4]]));
@@ -80,4 +80,20 @@ test('No separate PROJECTS.md or forbidden HTML files exist under CURRICULUM/CLA
   }
   walk(AI_DIR);
   assert.deepEqual(forbidden, [], `Found forbidden files under AI/: ${forbidden.join(', ')}`);
+});
+
+test('Class 5 course has 12 modules with lessons, projects and assessments', () => {
+ const root = path.join(AI_DIR,'Class-5/COURSE-CONTENT');
+ const dirs = ['TERM-1','TERM-2'].flatMap(term => fs.readdirSync(path.join(root,term)).map(m => path.join(root,term,m)));
+ assert.equal(dirs.length,12);
+ for (const dir of dirs) {
+   for (const file of ['README.md','TEACHER-GUIDE.md','LESSON.html','STUDENT-NOTES.md','PROJECT/TUTORIAL.html','PRACTICE/EXERCISES.md','PRACTICE/ANSWERS.md','PRACTICE/QUIZ.html']) assert.ok(fs.existsSync(path.join(dir,file)),file);
+   const ext = fs.existsSync(path.join(dir,'PROJECT/STARTER.ipynb')) ? 'ipynb' : 'html';
+   for (const name of ['STARTER','SOLUTION']) {
+      const p=path.join(dir,'PROJECT',name+'.'+ext);
+      assert.ok(fs.existsSync(p),p);
+      if(ext==='ipynb') assert.equal(JSON.parse(fs.readFileSync(p,'utf8')).nbformat,4);
+   }
+ }
+ assert.ok(fs.existsSync(path.join(root,'INDEX.html')));
 });

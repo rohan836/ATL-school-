@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Smart Calculator</title><link rel="stylesheet" href="../../../SHARED-RESOURCES/style.css"></head><body><main><p><a href="../../../INDEX.html">Course home</a></p><header><p class="note">CLASS 5 · COMPUTATIONAL THINKING, CODING &amp; AI</p><h1>Smart Calculator</h1></header><p><a href="../LESSON.html">Back to lesson</a> · <a href="README.md">Project files</a></p><section><h2>What you will build</h2><p>Write a program that accepts two numbers and computes their sum, difference and product.</p><h2>Steps</h2><ol><li>Open STARTER.ipynb in Jupyter. Run the first cell and read each line.</li><li>Replace the TODO values with numeric variables and calculate sum, difference and product.</li><li>Use float(input(...)) for two numbers. Print labelled results.</li><li>Test 8 and 2, 3 and 4, and a zero divisor. Compare with the expected output.</li></ol><p><a href="STARTER.ipynb" download>Open or save starter notebook</a>. In Jupyter, click a cell and press Shift+Enter.</p></section><section><h2>Step 1 — Run a small example</h2><pre><code>a = 8
+b = 2
+print(a + b)</code></pre><button type="button" class="copy">Copy code</button></section><section><h2>Build the project</h2><p>Try the starter before revealing the complete code.</p><pre><code>a = float(input('First number: '))
+b = float(input('Second number: '))
+# TODO: print sum, difference, product and safe quotient.
+print('Sum:', a + b)</code></pre><button type="button" class="copy">Copy code</button><details><summary>Reveal working solution</summary><pre><code>a = float(input('First number: '))
+b = float(input('Second number: '))
+print('Sum:', a + b)
+print('Difference:', a - b)
+print('Product:', a * b)
+if b == 0:
+    print('Cannot divide by zero')
+else:
+    print('Quotient:', a / b)</code></pre><button type="button" class="copy">Copy code</button></details><h3>What the code does</h3><ul><li>float converts numeric text to a number; a and b store the two inputs.</li><li>Arithmetic operators calculate the four results.</li><li>The supplied if/else is a preview of the next module and prevents division by zero.</li></ul><h3>Expected output</h3><p>Inputs 8 and 2 → Sum: 10.0, Difference: 6.0, Product: 16.0, Quotient: 4.0. A zero second input prints Cannot divide by zero.</p><h3>Test cases</h3><pre><code>assert 8 + 2 == 10
+assert 8 - 2 == 6
+assert 8 * 2 == 16
+assert 8 / 2 == 4
+print('Arithmetic checks passed')</code></pre><button type="button" class="copy">Copy code</button><p>Common mistakes: missing quotes, wrong indentation, text instead of a number, or running cells in the wrong order. Read the error, fix it and run again.</p><h3>Independent challenge</h3><p>Add a fifth calculation: the average of the two numbers.</p></section></main><script>document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{const t=b.previousElementSibling.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copied';}catch(e){const range=document.createRange();range.selectNodeContents(b.previousElementSibling);const sel=getSelection();sel.removeAllRanges();sel.addRange(range);b.textContent='Selected — use Ctrl+C';}}));</script></body></html>

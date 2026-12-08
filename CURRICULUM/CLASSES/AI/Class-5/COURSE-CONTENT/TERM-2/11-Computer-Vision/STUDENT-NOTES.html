@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Module 11: Computer Vision — Student Notes</title><link rel="stylesheet" href="../../SHARED-RESOURCES/style.css"></head><body><main><p><a href="../../INDEX.html">Course home</a></p><header><p class="note">CLASS 5 · COMPUTATIONAL THINKING, CODING &amp; AI</p><h1>Module 11: Computer Vision — Student Notes</h1></header><section>
+<p>Teach pixels, RGB channels, camera frames, visual features and recognition. Use a tiny trained pose classifier to map gestures to game actions; discuss lighting and errors.</p>
+<h2 id="how-computers-see">How computers see</h2>
+<p>A digital image is a grid of pixels. Each RGB pixel has red, green and blue channel values between 0 and 255. A camera supplies frames, which are individual images.</p>
+<p><strong>Example:</strong> Use the RGB sliders and compare colours. Zoom a pixel grid. Show how changing background or brightness changes image values.</p>
+<p><strong>Remember:</strong> A pixel is a colour measurement, not a word like 'hand'.</p>
+<p><strong>Try:</strong> What RGB values represent pure red?</p>
+<h2 id="gesture-controlled-game">Gesture-controlled game</h2>
+<p>Collect labelled hand poses left, right and stop against a plain background. A local nearest-example classifier estimates a pose from image features; map its label to movement. This is a simple demo, not robust hand tracking.</p>
+<p><strong>Example:</strong> Capture three varied samples per pose, train, then make a fresh pose. Press Predict/Move or enable live movement. Use arrows when camera is not available.</p>
+<p><strong>Remember:</strong> Gesture classification is different from precise hand landmark tracking.</p>
+<p><strong>Try:</strong> If the model predicts right when the hand shows left, what can you change?</p>
+<h2 id="what-i-can-do">What I can do</h2>
+<p>Explain pixels and build a game controlled by a locally trained visual classifier or keyboard fallback.</p>
+<p><a href="PROJECT/TUTORIAL.html">Open project tutorial</a> · <a href="PRACTICE/EXERCISES.html">Practice</a></p></section></main></body></html>

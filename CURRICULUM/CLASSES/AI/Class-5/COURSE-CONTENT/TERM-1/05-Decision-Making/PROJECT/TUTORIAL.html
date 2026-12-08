@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>School Quiz Game</title><link rel="stylesheet" href="../../../SHARED-RESOURCES/style.css"></head><body><main><p><a href="../../../INDEX.html">Course home</a></p><header><p class="note">CLASS 5 · COMPUTATIONAL THINKING, CODING &amp; AI</p><h1>School Quiz Game</h1></header><p><a href="../LESSON.html">Back to lesson</a> · <a href="README.md">Project files</a></p><section><h2>What you will build</h2><p>Build a quiz that checks answers and updates a score using conditions.</p><h2>Steps</h2><ol><li>Open STARTER.ipynb. Run the first condition example.</li><li>Ask one question using input, normalize it, and compare with the expected answer.</li><li>Use if/else to display feedback and increment score for correct answers.</li><li>Add a second question and a final score message; test all-correct and all-wrong runs.</li></ol><p><a href="STARTER.ipynb" download>Open or save starter notebook</a>. In Jupyter, click a cell and press Shift+Enter.</p></section><section><h2>Step 1 — Run a small example</h2><pre><code>score = 0
+answer = '  BLUE '
+if answer.strip().lower() == 'blue':
+    score += 1
+print(score)</code></pre><button type="button" class="copy">Copy code</button></section><section><h2>Build the project</h2><p>Try the starter before revealing the complete code.</p><pre><code>score = 0
+answer = input('What is 3 + 4? ')
+# TODO: check the answer and update score.
+# TODO: add a second question.
+print('Score:', score)</code></pre><button type="button" class="copy">Copy code</button><details><summary>Reveal working solution</summary><pre><code>score = 0
+answer = input('What is 3 + 4? ').strip()
+if answer == '7':
+    print('Correct!')
+    score += 1
+else:
+    print('Answer: 7')
+answer = input('What colour is a clear daytime sky? ').strip().lower()
+if answer == 'blue':
+    print('Correct!')
+    score += 1
+else:
+    print('Answer: blue')
+print('Score:', score, 'out of 2')</code></pre><button type="button" class="copy">Copy code</button></details><h3>What the code does</h3><ul><li>score starts at zero; input accepts a response.</li><li>strip removes extra spaces and lower makes capital letters irrelevant.</li><li>if checks equality, else handles a wrong answer, and += adds one point.</li></ul><h3>Expected output</h3><p>Enter 7 and BLUE → Correct! twice, Score: 2 out of 2. Wrong answers give 0.</p><h3>Test cases</h3><pre><code>assert '  BLUE '.strip().lower() == 'blue'
+assert '8' != '7'
+assert (True and False) == False
+print('Condition checks passed')</code></pre><button type="button" class="copy">Copy code</button><p>Common mistakes: missing quotes, wrong indentation, text instead of a number, or running cells in the wrong order. Read the error, fix it and run again.</p><h3>Independent challenge</h3><p>Add a third question; update the displayed maximum score.</p></section></main><script>document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{const t=b.previousElementSibling.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copied';}catch(e){const range=document.createRange();range.selectNodeContents(b.previousElementSibling);const sel=getSelection();sel.removeAllRanges();sel.addRange(range);b.textContent='Selected — use Ctrl+C';}}));</script></body></html>
